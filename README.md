@@ -5,7 +5,7 @@
 <br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lyagalasrinath.framer.website-16A34A?style=for-the-badge&logo=framer&logoColor=white)](https://lyagalasrinath.framer.website/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Srinath_Lyagala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srinath-lyagala/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Srinath_Lyagala-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/srinath-lyagala/])
 [![Email](https://img.shields.io/badge/Email-connectsrinathreddy@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=22C55E)](mailto:connectsrinathreddy@gmail.com)
 
 <p>
